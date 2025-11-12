@@ -32,6 +32,16 @@ class Item(BaseModel):
 
   class Config:
     orm_mode=True
+
+
+class Division(BaseModel):
+  id:int
+  divisionname:str
+  divisionid:int
+
+  class Config:
+    orm_mode=True
+
   
 
 
